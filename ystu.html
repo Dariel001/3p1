@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Accademia di Acquerello Creativo™: oltre 150 progetti guidati, 10 libri digitali, certificato di completamento e 7 bonus inclusi per imparare l'acquerello da zero.">
+<title>Accademia di Acquerello Creativo™ — Impara l'acquerello passo dopo passo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --canvas:#faf9f6;--surface:#f2efe9;--surface-strong:#e8e3da;
+  --ink:#231f1d;--ink-muted:#5c544f;--ink-subtle:#786f69;
+  --rule:#e1dbd1;--accent:#b8335c;--accent-hover:#96274a;
+  --botanical:#285947;--botanical-soft:#eaf2ee;--gold:#e6c67c;--white:#fff;
+  --serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',system-ui,-apple-system,sans-serif;
+}
+html{scroll-behavior:smooth;overflow-x:hidden;background:var(--canvas);color:var(--ink);font-family:var(--sans)}
+body{margin:0;background:var(--canvas);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:64px}
+@media(min-width:768px){body{padding-bottom:0}}
+h1,h2,h3{font-family:var(--serif);margin:0;text-wrap:balance;line-height:1.1}
+p{margin:0}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font-family:inherit}
+.container{width:min(calc(100% - 32px),1140px);margin:0 auto}
+.container-narrow{width:min(calc(100% - 32px),820px);margin:0 auto}
+.tabular{font-variant-numeric:tabular-nums}
+.promo-bar{background:var(--ink);color:var(--canvas);padding:10px 16px;text-align:center;font-size:12.5px;font-weight:500}
+.promo-bar .inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 10px}
+.promo-bar strong{color:#fff;font-weight:600}
+.promo-sep{opacity:.4}
+.promo-timer{color:var(--gold);font-weight:600;font-variant-numeric:tabular-nums}
+.site-header{position:sticky;top:0;z-index:40;background:rgba(250,249,246,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(225,219,209,.85)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:64px}
+.brand{font-family:var(--serif);font-size:20px;font-weight:700;text-decoration:none;color:var(--ink);white-space:nowrap;flex-shrink:0;letter-spacing:-.01em}
+.nav-links{display:none;align-items:center;gap:28px;font-size:14px;font-weight:500;color:var(--ink-muted)}
+.nav-links a{text-decoration:none;white-space:nowrap;transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+@media(min-width:768px){.nav-links{display:flex}}
+.btn-nav{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap;flex-shrink:0;transition:background .2s}
+.btn-nav:hover{background:var(--accent-hover)}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:14px 28px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-size:15px;font-weight:600;transition:background .2s,transform .2s}
+.btn-primary:hover{background:var(--accent-hover);transform:translateY(-1px)}
+.btn-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 14px;font-size:14px;font-weight:500;color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:7px;transition:text-decoration-color .2s}
+.btn-secondary:hover{text-decoration-color:var(--ink)}
+.btn-light{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:14px 32px;border-radius:999px;background:var(--canvas);color:var(--ink);text-decoration:none;font-size:15.5px;font-weight:600;transition:transform .2s}
+.btn-light:hover{transform:translateY(-1px)}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.03em;color:var(--accent)}
+.kicker-muted{font-size:12px;font-weight:600;letter-spacing:.03em;color:var(--ink-subtle)}
+.kicker-gold{font-size:12px;font-weight:600;letter-spacing:.03em;color:var(--gold)}
+.section-title{font-size:clamp(30px,4vw,42px);letter-spacing:-.015em;color:var(--ink)}
+.section-lead{margin-top:14px;font-size:16px;color:var(--ink-muted);line-height:1.65}
+.center{text-align:center}
+.center-box{max-width:660px;margin:0 auto}
+.hero{padding:56px 0 48px;border-bottom:1px solid var(--rule);background-color:var(--canvas);background-image:radial-gradient(rgba(35,31,29,.028) 1px,transparent 0),radial-gradient(rgba(184,51,92,.02) 1px,transparent 0);background-size:28px 28px;background-position:0 0,14px 14px}
+.hero-grid{display:grid;gap:36px;align-items:stretch}
+@media(min-width:960px){.hero{padding:72px 0 56px}.hero-grid{grid-template-columns:1fr 1fr;gap:48px}}
+.hero-copy{display:flex;flex-direction:column;justify-content:center}
+.hero h1{margin-top:16px;font-size:clamp(36px,4.8vw,60px);line-height:1.05;letter-spacing:-.02em}
+.hero h1 em{color:var(--accent);font-weight:600;font-style:italic}
+.hero-sub{margin-top:20px;font-size:17px;line-height:1.65;color:var(--ink-muted);max-width:540px}
+.hero-rating{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--ink)}
+.stars{color:#d97706;letter-spacing:1.5px;font-size:15px}
+.hero-actions{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.hero-micro{margin-top:16px;font-size:12.5px;color:var(--ink-subtle)}
+.video-card{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--rule);background:var(--surface-strong);min-height:300px;display:flex;box-shadow:0 24px 60px -30px rgba(35,31,29,.22)}
+.video-card video{width:100%;height:100%;object-fit:cover;display:block}
+.video-scrim{position:absolute;inset:auto 0 0 0;height:96px;background:linear-gradient(to top,rgba(35,31,29,.7),rgba(35,31,29,.18),transparent);pointer-events:none}
+.video-bar{position:absolute;left:16px;right:16px;bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.video-caption{font-size:12px;font-weight:500;color:#fff}
+.video-controls{display:flex;gap:6px}
+.icon-btn{width:36px;height:36px;border-radius:50%;border:0;background:rgba(250,249,246,.92);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;font-size:13px;font-weight:700;transition:background .2s}
+.icon-btn:hover{background:#fff}
+.metrics-strip{margin-top:46px;padding-top:30px;border-top:1px solid var(--rule);display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+@media(min-width:720px){.metrics-strip{grid-template-columns:repeat(4,1fr)}}
+.metric strong{display:block;font-family:var(--serif);font-size:clamp(28px,3.2vw,36px);line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.metric strong.accent{color:var(--accent)}
+.metric span{display:block;margin-top:6px;font-size:13px;color:var(--ink-muted)}
+.section{padding:76px 0}
+.section-surface{background:var(--surface);border-top:1px solid var(--rule)}
+.section-bordered{border-top:1px solid var(--rule)}
+.section-dark{background:var(--ink);color:var(--canvas);padding:84px 0}
+.compare-box{margin-top:42px;border:1px solid var(--rule);border-radius:18px;overflow:hidden;background:var(--canvas)}
+.compare-head{display:none;grid-template-columns:1fr 1fr;background:var(--surface);border-bottom:1px solid var(--rule);font-size:12px;font-weight:600}
+.compare-head div{padding:14px 24px}
+.compare-head .col-no{color:var(--ink-subtle)}
+.compare-head .col-yes{color:var(--botanical);border-left:1px solid var(--rule)}
+@media(min-width:680px){.compare-head{display:grid}}
+.compare-row{display:grid;border-bottom:1px solid var(--rule)}
+.compare-row:last-child{border-bottom:0}
+@media(min-width:680px){.compare-row{grid-template-columns:1fr 1fr}}
+.compare-cell{display:flex;align-items:flex-start;gap:12px;padding:18px 22px;font-size:14.5px;line-height:1.55}
+.compare-no{color:var(--ink-muted)}
+.compare-no .mark{color:var(--accent);font-weight:700;flex-shrink:0}
+.compare-yes{background:rgba(234,242,238,.42);color:var(--ink);font-weight:500;border-top:1px solid var(--rule)}
+@media(min-width:680px){.compare-yes{border-top:0;border-left:1px solid var(--rule)}}
+.compare-yes .mark{color:var(--botanical);font-weight:700;flex-shrink:0}
+.compare-closing{max-width:600px;margin:28px auto 0;text-align:center;font-size:15.5px;color:var(--ink-muted)}
+.steps-grid{margin-top:42px;display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:600px){.steps-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.steps-grid{grid-template-columns:repeat(4,1fr)}}
+.step-tab{cursor:pointer;text-align:left;padding:20px;border-radius:14px;border:1px solid var(--rule);background:var(--canvas);color:var(--ink);transition:all .2s}
+.step-tab:hover{border-color:rgba(35,31,29,.4)}
+.step-tab .num{font-size:12px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+.step-tab h3{margin-top:8px;font-size:20px;line-height:1.25}
+.step-tab p{margin-top:8px;font-size:13px;color:var(--ink-muted);line-height:1.5}
+.step-tab.active{background:var(--ink);border-color:var(--ink);color:var(--canvas)}
+.step-tab.active .num{color:var(--gold)}
+.step-tab.active p{color:rgba(250,249,246,.8)}
+.step-panel{margin-top:20px;border:1px solid var(--rule);border-radius:18px;background:var(--canvas);padding:28px 32px;display:grid;gap:24px;align-items:center}
+@media(min-width:768px){.step-panel{grid-template-columns:2fr 1fr;gap:36px}}
+.step-panel-meta{font-size:12px;font-weight:500;color:var(--ink-subtle);font-variant-numeric:tabular-nums}
+.step-panel-text{margin-top:10px;font-size:17px;line-height:1.65;color:var(--ink)}
+.step-panel-outcome{border-top:1px solid var(--rule);padding-top:16px}
+@media(min-width:768px){.step-panel-outcome{border-top:0;border-left:1px solid var(--rule);padding-top:0;padding-left:32px}}
+.step-panel-outcome span{font-size:12px;color:var(--ink-subtle)}
+.step-panel-outcome strong{display:block;margin-top:6px;font-family:var(--serif);font-size:20px;color:var(--botanical);line-height:1.3}
+.gallery-top{display:flex;flex-direction:column;gap:20px}
+@media(min-width:860px){.gallery-top{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.filter-bar{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:10px;border:1px solid var(--rule);background:var(--surface);align-self:flex-start}
+.filter-btn{border:0;background:transparent;color:var(--ink-muted);padding:7px 13px;border-radius:7px;font-size:12.5px;font-weight:500;cursor:pointer;white-space:nowrap;transition:all .18s}
+.filter-btn.active{background:var(--canvas);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.slider-track{margin-top:34px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:10px;scrollbar-width:none}
+.slider-track::-webkit-scrollbar{display:none}
+.project-card{flex:0 0 72vw;max-width:270px;scroll-snap-align:center;border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:var(--canvas);cursor:pointer;text-align:left;padding:0;transition:border-color .2s}
+.project-card:hover{border-color:rgba(35,31,29,.42)}
+.project-card .thumb{aspect-ratio:4/5;width:100%;overflow:hidden;background:var(--surface)}
+.project-card img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.project-card:hover img{transform:scale(1.03)}
+.project-card .meta{padding:14px 16px}
+.project-card .meta small{display:block;font-size:11.5px;color:var(--ink-subtle);font-variant-numeric:tabular-nums}
+.project-card .meta h3{margin-top:4px;font-size:18px;font-weight:600;color:var(--ink)}
+.slider-footer{margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.scroll-hint{font-size:12px;font-weight:500;color:var(--ink-subtle);letter-spacing:.02em}
+.round-arrows{display:flex;gap:8px}
+.arrow-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--canvas);color:var(--ink);font-size:18px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background .2s}
+.arrow-btn:hover{background:var(--surface)}
+.cert-grid{display:grid;gap:36px;align-items:center}
+@media(min-width:960px){.cert-grid{grid-template-columns:5fr 7fr;gap:48px}}
+.cert-title{margin-top:12px;font-size:clamp(30px,4vw,42px);color:#fff;line-height:1.1}
+.cert-title em{color:var(--gold);font-style:italic;font-weight:600}
+.cert-lead{margin-top:18px;font-size:16px;line-height:1.65;color:rgba(250,249,246,.8)}
+.cert-list{margin:28px 0 0;padding:24px 0 0;border-top:1px solid rgba(250,249,246,.15);list-style:none;display:grid;gap:12px;font-size:14px;color:rgba(250,249,246,.92)}
+.cert-list li{display:flex;gap:10px;align-items:flex-start}
+.cert-list .mark{color:var(--gold);font-weight:700}
+.cert-frame{border:1px solid rgba(250,249,246,.2);border-radius:18px;background:var(--canvas);padding:14px;cursor:pointer;width:100%;text-align:left;transition:transform .2s}
+.cert-frame:hover{transform:scale(1.008)}
+.cert-frame img{width:100%;border-radius:12px}
+.cert-frame .caption{margin-top:10px;display:flex;justify-content:space-between;font-size:12px;color:var(--ink-muted);padding:0 4px}
+.bonus-header{display:flex;flex-direction:column;gap:12px}
+@media(min-width:768px){.bonus-header{flex-direction:row;align-items:flex-end;justify-content:space-between}}
+.bonus-summary{font-size:14px;font-weight:600;color:var(--botanical);white-space:nowrap;font-variant-numeric:tabular-nums}
+.bonus-grid{margin-top:40px;display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:680px){.bonus-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.bonus-grid{grid-template-columns:repeat(3,1fr)}}
+.bonus-card{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:var(--canvas)}
+@media(min-width:1024px){.bonus-card.featured{grid-column:span 2;flex-direction:row}.bonus-card.featured .bonus-media{width:46%;flex-shrink:0;aspect-ratio:auto}}
+.bonus-media{aspect-ratio:4/3;width:100%;overflow:hidden;background:var(--surface);border:0;padding:0;cursor:pointer}
+.bonus-media img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.bonus-media:hover img{transform:scale(1.03)}
+.bonus-body{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:20px 22px}
+.bonus-meta{font-size:12px;font-weight:500;color:var(--ink-subtle);font-variant-numeric:tabular-nums}
+.bonus-body h3{margin-top:8px;font-size:21px;line-height:1.25}
+.bonus-body p{margin-top:10px;font-size:14px;color:var(--ink-muted);line-height:1.55}
+.bonus-price-row{margin-top:18px;padding-top:12px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;font-size:12.5px}
+.bonus-price-row s{color:var(--ink-subtle);font-variant-numeric:tabular-nums}
+.bonus-price-row strong{color:var(--botanical);font-weight:600}
+.testi-card{flex:0 0 80vw;max-width:330px;scroll-snap-align:center;border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:var(--canvas);display:flex;flex-direction:column}
+.testi-media{aspect-ratio:4/3;width:100%;overflow:hidden;background:var(--surface);border:0;padding:0;cursor:pointer}
+.testi-media img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.testi-media:hover img{transform:scale(1.03)}
+.testi-body{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:20px}
+.testi-quote{margin-top:10px;font-family:var(--serif);font-style:italic;font-size:15.5px;line-height:1.5;color:var(--ink)}
+.testi-who{margin-top:18px;padding-top:12px;border-top:1px solid var(--rule);font-size:12px;color:var(--ink-muted)}
+.testi-who strong{color:var(--ink)}
+.anchor-grid{margin:40px auto 0;max-width:860px;display:grid;gap:14px}
+@media(min-width:680px){.anchor-grid{grid-template-columns:repeat(3,1fr)}}
+.anchor-card{border:1px solid var(--rule);border-radius:14px;background:var(--canvas);padding:20px}
+.anchor-card.highlight{border-color:rgba(184,51,92,.45)}
+.anchor-card small{font-size:12px;font-weight:600;color:var(--ink-subtle)}
+.anchor-card.highlight small{color:var(--accent)}
+.anchor-card strong{display:block;margin-top:8px;font-family:var(--serif);font-size:24px;color:var(--ink);font-variant-numeric:tabular-nums}
+.anchor-card p{margin-top:8px;font-size:12.5px;color:var(--ink-muted);line-height:1.5}
+.offer-sheet{margin:34px auto 0;max-width:980px;border:1px solid var(--rule);border-radius:20px;overflow:hidden;background:var(--canvas);box-shadow:0 24px 60px -28px rgba(35,31,29,.18)}
+.offer-grid{display:grid}
+@media(min-width:900px){.offer-grid{grid-template-columns:7fr 5fr}}
+.offer-left{padding:28px;background:rgba(242,239,233,.55);border-bottom:1px solid var(--rule)}
+@media(min-width:900px){.offer-left{padding:36px;border-bottom:0;border-right:1px solid var(--rule)}}
+.offer-mockup{margin-top:18px;border:1px solid var(--rule);border-radius:14px;background:var(--canvas);padding:10px}
+.offer-mockup img{width:100%;border-radius:10px;aspect-ratio:16/10;object-fit:cover}
+.stack-list{margin:20px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.stack-list li{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:13.5px;color:var(--ink-muted)}
+.stack-list li.core{color:var(--ink)}
+.stack-list .check{color:var(--botanical);font-weight:700;margin-right:6px}
+.stack-list .val{flex-shrink:0;color:var(--ink-subtle);font-variant-numeric:tabular-nums}
+.stack-total{display:flex;justify-content:space-between;align-items:center;padding-top:16px;font-size:14px;font-weight:600;color:var(--ink)}
+.stack-total s{color:var(--ink-subtle);font-variant-numeric:tabular-nums}
+.offer-right{padding:32px 28px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+@media(min-width:900px){.offer-right{padding:36px}}
+.savings-line{font-size:12.5px;font-weight:600;color:var(--botanical);font-variant-numeric:tabular-nums}
+.price-label{margin-top:16px;font-size:13.5px;color:var(--ink-subtle)}
+.price-main{margin-top:4px;font-family:var(--serif);font-size:64px;line-height:1;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.price-main sup{font-size:26px;vertical-align:super;margin-right:2px}
+.price-note{margin-top:10px;font-size:12.5px;font-weight:500;color:var(--ink-muted)}
+.offer-cta{margin-top:26px;width:100%}
+.offer-trust{margin-top:22px;padding-top:18px;border-top:1px solid var(--rule);display:grid;gap:10px;text-align:left;font-size:12.5px;color:var(--ink-muted)}
+.guarantee-box{margin:34px auto 0;max-width:860px;border:1px solid var(--rule);border-radius:18px;background:var(--canvas);padding:26px 28px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+@media(min-width:680px){.guarantee-box{flex-direction:row;text-align:left;padding:30px 34px}}
+.guarantee-badge{width:56px;height:56px;border-radius:50%;background:var(--botanical-soft);color:var(--botanical);display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0}
+.guarantee-box h3{font-size:22px;color:var(--ink)}
+.guarantee-box p{margin-top:6px;font-size:14px;color:var(--ink-muted);line-height:1.6}
+.faq-list{margin-top:36px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.faq-item{border-bottom:1px solid var(--rule)}
+.faq-item:last-child{border-bottom:0}
+.faq-btn{width:100%;border:0;background:transparent;padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;font-size:15.5px;font-weight:600;color:var(--ink);cursor:pointer;transition:color .2s}
+.faq-btn:hover{color:var(--accent)}
+.faq-body{display:none;padding:0 28px 20px 0;font-size:14.5px;line-height:1.65;color:var(--ink-muted)}
+.faq-item.open .faq-body{display:block}
+.faq-icon{font-size:20px;font-weight:400;color:var(--ink-subtle);flex-shrink:0}
+.final-close{background:var(--ink);color:var(--canvas);text-align:center;padding:82px 0}
+.final-close h2{margin-top:14px;font-size:clamp(32px,4.5vw,48px);color:#fff}
+.final-close p.lead{margin:18px auto 0;max-width:560px;font-size:16px;color:rgba(250,249,246,.8)}
+.final-close .cta-wrap{margin-top:30px}
+.final-close .micro{margin-top:14px;font-size:12.5px;color:rgba(250,249,246,.65)}
+.site-footer{background:#1a1715;border-top:1px solid rgba(250,249,246,.1);padding:40px 16px;text-align:center;font-size:12px;color:rgba(250,249,246,.65)}
+.site-footer .footer-brand{font-family:var(--serif);font-size:16px;font-weight:600;color:#fff}
+.footer-links{margin-top:12px;display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.footer-links a{text-decoration:none;transition:color .2s}
+.footer-links a:hover{color:#fff}
+.footer-copy{margin-top:18px}
+.mobile-bar{position:fixed;inset:auto 0 0 0;z-index:35;background:rgba(250,249,246,.96);backdrop-filter:blur(10px);border-top:1px solid var(--rule);padding:8px 16px;display:none;align-items:center;justify-content:space-between;gap:12px}
+.mobile-bar.visible{display:flex}
+@media(min-width:768px){.mobile-bar{display:none!important}}
+.mobile-price s{display:block;font-size:11px;color:var(--ink-subtle);line-height:1.1;font-variant-numeric:tabular-nums}
+.mobile-price strong{font-family:var(--serif);font-size:20px;color:var(--ink);line-height:1.1;font-variant-numeric:tabular-nums}
+.mobile-cta{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 20px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap}
+.lightbox{position:fixed;inset:0;z-index:60;background:rgba(35,31,29,.88);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px}
+.lightbox.open{display:flex}
+.lightbox-dialog{width:100%;max-width:860px;background:var(--canvas);border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.lightbox-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;border-bottom:1px solid var(--rule)}
+.lightbox-head h3{font-size:19px;color:var(--ink)}
+.lightbox-head small{display:block;font-size:12px;color:var(--ink-muted)}
+.lightbox-close{width:38px;height:38px;border-radius:50%;border:1px solid var(--rule);background:transparent;color:var(--ink);font-size:18px;cursor:pointer;flex-shrink:0}
+.lightbox-stage{position:relative;background:var(--surface);padding:20px;display:flex;align-items:center;justify-content:center;max-height:68vh}
+.lightbox-stage img{max-height:60vh;width:auto;border-radius:10px;object-fit:contain}
+.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(250,249,246,.95);color:var(--ink);font-size:18px;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.18)}
+.lightbox-prev{left:12px}
+.lightbox-next{right:12px}
+.lightbox-foot{padding:14px 20px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--ink-muted)}
+</style>
+</head>
+<body>
+
+<div class="promo-bar">
+  <div class="inner">
+    <span>Offerta di lancio: pack completo a <strong>€19,90</strong> invece di €197</span>
+    <span class="promo-sep" aria-hidden="true">·</span>
+    <span class="promo-timer" id="promo-timer">Prezzo riservato per 20:00</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#inizio">Acquerello Creativo</a>
+    <nav class="nav-links" aria-label="Navigazione principale">
+      <a href="#metodo">Il metodo</a>
+      <a href="#progetti">Progetti</a>
+      <a href="#bonus">7 bonus</a>
+      <a href="#recensioni">Recensioni</a>
+    </nav>
+    <a class="btn-nav" href="#offerta">Inizia a €19,90</a>
+  </div>
+</header>
+
+<main id="inizio">
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Percorso digitale · Accesso immediato · Principianti</p>
+          <h1>Crea acquerelli meravigliosi, <em>anche se parti da zero.</em></h1>
+          <p class="hero-sub">Oltre 150 progetti guidati passo dopo passo e 10 libri digitali in un unico percorso ordinato, per dipingere al tuo ritmo e senza più perderti tra tutorial sparsi.</p>
+          <div class="hero-rating">
+            <span class="stars" aria-label="Valutazione 4,8 su 5">★★★★★</span>
+            <strong class="tabular">4,8/5</strong>
+            <span style="color:var(--ink-subtle)">·</span>
+            <span style="color:var(--ink-muted)">Oltre 4.200 allieve in Italia</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#offerta">Sì, voglio iniziare a €19,90 →</a>
+            <a class="btn-secondary" href="#progetti">Guarda i progetti</a>
+          </div>
+          <p class="hero-micro">Pagamento unico · Accesso a vita · Garanzia 15 giorni · 7 bonus e certificato inclusi</p>
+        </div>
+
+        <div class="video-card">
+          <video id="hero-video" autoplay muted loop playsinline preload="auto" aria-label="Anteprima dei progetti ad acquerello guidati">
+            <source src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791240939624_video-landing-liviano.mp4" type="video/mp4">
+          </video>
+          <div class="video-scrim"></div>
+          <div class="video-bar">
+            <span class="video-caption">Estratto dai progetti guidati · Dal foglio bianco all’opera finita</span>
+            <div class="video-controls">
+              <button class="icon-btn" id="btn-play" type="button" aria-label="Metti in pausa video">❚❚</button>
+              <button class="icon-btn" id="btn-mute" type="button" aria-label="Attiva audio video">🔇</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="metric"><strong>+150</strong><span>Progetti guidati passo dopo passo</span></div>
+        <div class="metric"><strong>10 libri</strong><span>Un unico percorso ordinato</span></div>
+        <div class="metric"><strong>+420</strong><span>Illustrazioni di riferimento</span></div>
+        <div class="metric"><strong class="accent">4,8/5</strong><span>Valutazione media allieve</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container-narrow">
+      <div class="center center-box">
+        <p class="kicker-muted">Perché quasi tutte si fermano all’inizio</p>
+        <h2 class="section-title" style="margin-top:10px">Non è mancanza di talento. È mancanza di una guida chiara.</h2>
+        <p class="section-lead">La maggior parte delle persone abbandona l’acquerello perché prova da sola, salta da un video all’altro e non capisce come ottenere colori puliti.</p>
+      </div>
+
+      <div class="compare-box">
+        <div class="compare-head">
+          <div class="col-no">Senza un metodo</div>
+          <div class="col-yes">Con l’Accademia di Acquerello Creativo™</div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell compare-no"><span class="mark">×</span><span>Apri il quaderno e resti bloccata davanti al foglio bianco.</span></div>
+          <div class="compare-cell compare-yes"><span class="mark">✓</span><span>Hai oltre 150 progetti in ordine di difficoltà: sai subito cosa dipingere oggi.</span></div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell compare-no"><span class="mark">×</span><span>Mescoli i colori a caso e ottieni tinte fangose o troppo spente.</span></div>
+          <div class="compare-cell compare-yes"><span class="mark">✓</span><span>Segui tabelle pratiche di miscele testate per ottenere tonalità pulite e luminose.</span></div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell compare-no"><span class="mark">×</span><span>Salti da un tutorial su YouTube all’altro senza un vero filo logico.</span></div>
+          <div class="compare-cell compare-yes"><span class="mark">✓</span><span>Segui un percorso unico diviso in 10 volumi progressivi, senza distrazioni.</span></div>
+        </div>
+        <div class="compare-row">
+          <div class="compare-cell compare-no"><span class="mark">×</span><span>Spendi soldi in pennelli o carte sbagliate che complicano ogni prova.</span></div>
+          <div class="compare-cell compare-yes"><span class="mark">✓</span><span>Consulti la lista essenziale per livello e budget prima di fare qualsiasi acquisto.</span></div>
+        </div>
+      </div>
+
+      <p class="compare-closing"><strong style="color:var(--ink)">L’acquerello non è un dono riservato a pochi.</strong> È un’abilità concreta che si costruisce con la giusta sequenza di esercizi.</p>
+    </div>
+  </section>
+
+  <section class="section section-surface" id="metodo">
+    <div class="container">
+      <div class="center center-box">
+        <p class="kicker">Come funziona ogni progetto</p>
+        <h2 class="section-title" style="margin-top:10px">Quattro passaggi semplici per passare dal foglio bianco all’opera finita.</h2>
+        <p class="section-lead">Tocca ogni fase per scoprire cosa succede nei 20–30 minuti che dedichi al tuo tavolo da pittura.</p>
+      </div>
+
+      <div class="steps-grid" role="tablist" aria-label="Fasi del metodo">
+        <button class="step-tab active" type="button" role="tab" data-step="0">
+          <div class="num">Passo 01</div>
+          <h3>Bozzetto semplice</h3>
+          <p>Parti da una traccia chiara senza stress da disegno.</p>
+        </button>
+        <button class="step-tab" type="button" role="tab" data-step="1">
+          <div class="num">Passo 02</div>
+          <h3>Prime velature</h3>
+          <p>Stendi i colori chiari rispettando acqua e luce.</p>
+        </button>
+        <button class="step-tab" type="button" role="tab" data-step="2">
+          <div class="num">Passo 03</div>
+          <h3>Strati e profondità</h3>
+          <p>Costruisci volume con ombre, contrasti e texture.</p>
+        </button>
+        <button class="step-tab" type="button" role="tab" data-step="3">
+          <div class="num">Passo 04</div>
+          <h3>Dettagli e firma</h3>
+          <p>Completa i tocchi finali e conserva il tuo progresso.</p>
+        </button>
+      </div>
+
+      <div class="step-panel" id="step-panel">
+        <div>
+          <div class="step-panel-meta" id="step-meta">01. Bozzetto semplice · Circa 5 minuti</div>
+          <p class="step-panel-text" id="step-detail">Ogni progetto si apre con forme geometriche semplici e guide visive proporzionate. Anche se non hai mai disegnato, sai esattamente dove appoggiare la matita prima di toccare il colore.</p>
+        </div>
+        <div class="step-panel-outcome">
+          <span>Risultato del passaggio</span>
+          <strong id="step-outcome">Foglio pronto e composizione già bilanciata</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-bordered" id="progetti">
+    <div class="container">
+      <div class="gallery-top">
+        <div style="max-width:600px">
+          <p class="kicker">Anteprima della raccolta · +150 progetti inclusi</p>
+          <h2 class="section-title" style="margin-top:10px">Dieci tavole di esempio tratte dall’Accademia.</h2>
+          <p class="section-lead">Tocca una tavola per ingrandirla e osservare sfumature, luce e dettagli.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filtra per livello">
+          <button class="filter-btn active" type="button" data-filter="Tutti">Tutti</button>
+          <button class="filter-btn" type="button" data-filter="Base">Base</button>
+          <button class="filter-btn" type="button" data-filter="Intermedio">Intermedio</button>
+          <button class="filter-btn" type="button" data-filter="Creativo">Creativo</button>
+        </div>
+      </div>
+
+      <div class="slider-track" id="projects-track"></div>
+
+      <div class="slider-footer">
+        <span class="scroll-hint">Scorri per vedere altre tavole →</span>
+        <div class="round-arrows">
+          <button class="arrow-btn" type="button" data-slide="projects-track" data-dir="prev" aria-label="Tavole precedenti">←</button>
+          <button class="arrow-btn" type="button" data-slide="projects-track" data-dir="next" aria-label="Tavole successive">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-dark">
+    <div class="container">
+      <div class="cert-grid">
+        <div>
+          <p class="kicker-gold">Certificato incluso nel pack</p>
+          <h2 class="cert-title">Non impari soltanto a dipingere. <em>Ottieni il tuo certificato.</em></h2>
+          <p class="cert-lead">Al completamento del percorso ricevi il <strong style="color:#fff">Certificato Accademia di Acquerello Creativo™</strong>: un riconoscimento personale del tempo dedicato alla tua creatività, già incluso senza costi extra.</p>
+          <ul class="cert-list">
+            <li><span class="mark">✓</span><span>Certificato digitale pronto da stampare e incorniciare</span></li>
+            <li><span class="mark">✓</span><span>Riconoscimento del percorso e delle competenze acquisite</span></li>
+            <li><span class="mark">✓</span><span>Incluso oggi senza alcuna spesa aggiuntiva</span></li>
+          </ul>
+        </div>
+        <div>
+          <button class="cert-frame" type="button" id="open-cert">
+            <img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791241575847_certificato-acquerello-creativo.webp" alt="Certificato ufficiale Accademia di Acquerello Creativo">
+            <span class="caption"><span>Certificato Accademia di Acquerello Creativo™</span><strong style="color:var(--ink)">Ingrandisci</strong></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-bordered" id="bonus">
+    <div class="container">
+      <div class="bonus-header">
+        <div style="max-width:620px">
+          <p class="kicker">Solo in questa offerta · Valore reale €146</p>
+          <h2 class="section-title" style="margin-top:10px">7 bonus pratici inclusi gratis con il tuo pack.</h2>
+          <p class="section-lead">Strumenti creati per toglierti ogni dubbio: quali colori mescolare, cosa comprare, come comporre il foglio e come allenarti nei primi 30 giorni.</p>
+        </div>
+        <span class="bonus-summary">Totale bonus €146 → €0 oggi</span>
+      </div>
+
+      <div class="bonus-grid" id="bonus-grid"></div>
+    </div>
+  </section>
+
+  <section class="section section-bordered" id="recensioni">
+    <div class="container">
+      <div class="bonus-header">
+        <div style="max-width:600px">
+          <p class="kicker">4,8/5 · Oltre 4.200 allieve</p>
+          <h2 class="section-title" style="margin-top:10px">Cosa dicono le allieve che hanno già iniziato.</h2>
+          <p class="section-lead">Guarda alcune opere realizzate e leggi le esperienze di chi ha deciso di dedicarsi del tempo con l’acquerello.</p>
+        </div>
+        <div class="round-arrows">
+          <button class="arrow-btn" type="button" data-slide="testimonials-track" data-dir="prev" aria-label="Recensioni precedenti">←</button>
+          <button class="arrow-btn" type="button" data-slide="testimonials-track" data-dir="next" aria-label="Recensioni successive">→</button>
+        </div>
+      </div>
+
+      <div class="slider-track" id="testimonials-track" style="margin-top:34px"></div>
+      <p class="scroll-hint" style="margin-top:16px">Scorri per leggere altre testimonianze →</p>
+    </div>
+  </section>
+
+  <section class="section section-surface" id="offerta">
+    <div class="container">
+      <div class="center center-box">
+        <p class="kicker">Accesso completo · Pagamento unico</p>
+        <h2 class="section-title" style="margin-top:10px">Tutto il percorso dell’Accademia, oggi in un unico pack.</h2>
+        <p class="section-lead">Nessun abbonamento, nessun rinnovo nascosto. Confronta cosa ricevi con il costo reale di una singola giornata di corso in presenza.</p>
+      </div>
+
+      <div class="anchor-grid">
+        <div class="anchor-card">
+          <small>Workshop in presenza</small>
+          <strong>€75 – €120</strong>
+          <p>Una sola giornata per un singolo dipinto, senza guide da rivedere a casa.</p>
+        </div>
+        <div class="anchor-card">
+          <small>Abbonamenti mensili</small>
+          <strong>€29 / mese</strong>
+          <p>Circa €348 all’anno e perdi l’accesso nel momento in cui disdici.</p>
+        </div>
+        <div class="anchor-card highlight">
+          <small>Accademia completa oggi</small>
+          <strong>€19,90 una volta</strong>
+          <p>10 libri, +150 progetti, certificato e 7 bonus. Tuoi per sempre.</p>
+        </div>
+      </div>
+
+      <div class="offer-sheet">
+        <div class="offer-grid">
+          <div class="offer-left">
+            <p class="kicker-muted">Riepilogo trasparente del valore · 10 volumi + 7 bonus</p>
+            <h3 style="margin-top:6px;font-size:25px">Accademia di Acquerello Creativo™</h3>
+            <div class="offer-mockup">
+              <img src="https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791239990480_academia-de-acuarela-creativa.webp" alt="Raccolta completa Accademia di Acquerello Creativo">
+            </div>
+            <ul class="stack-list">
+              <li class="core"><span><span class="check">✓</span><strong>Percorso base 10 libri</strong> · +150 progetti e +420 illustrazioni</span><span class="val">€51</span></li>
+              <li class="core"><span><span class="check">✓</span><strong>Certificato di completamento</strong> incluso</span><span class="val" style="color:var(--botanical);font-weight:600">Incluso</span></li>
+              <li><span><span class="check">✓</span>Bonus 1: Guida alle miscele di colori</span><span class="val">€27</span></li>
+              <li><span><span class="check">✓</span>Bonus 2: Guida livello pro</span><span class="val">€39</span></li>
+              <li><span><span class="check">✓</span>Bonus 3: Modelli di composizione</span><span class="val">€15</span></li>
+              <li><span><span class="check">✓</span>Bonus 4: Lista dei materiali essenziali</span><span class="val">€12</span></li>
+              <li><span><span class="check">✓</span>Bonus 5: Guida alla flora e ai botanicals</span><span class="val">€22</span></li>
+              <li><span><span class="check">✓</span>Bonus 6: Tabella di marcia per principianti</span><span class="val">€17</span></li>
+              <li><span><span class="check">✓</span>Bonus 7: Palette di colori per stagione</span><span class="val">€14</span></li>
+            </ul>
+            <div class="stack-total"><span>Valore complessivo verificato</span><s>€197,00</s></div>
+          </div>
+
+          <div class="offer-right">
+            <p class="savings-line">Risparmi €177,10 (-90% sul valore totale)</p>
+            <p class="price-label">Prezzo di lancio oggi</p>
+            <div class="price-main"><sup>€</sup>19,90</div>
+            <p class="price-note">Pagamento unico · Accesso a vita · Nessun abbonamento</p>
+            <a class="btn-primary offer-cta" href="https://manual-arteterapia.impultienda.ar/checkout">Ottieni l’accesso immediato →</a>
+            <div class="offer-trust">
+              <div>✉ Consegna immediata via email subito dopo il pagamento</div>
+              <div>🔒 Checkout crittografato e pagamento protetto</div>
+              <div>🛡 Garanzia soddisfatta o rimborsata di 15 giorni</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="guarantee-box">
+        <div class="guarantee-badge" aria-hidden="true">🛡</div>
+        <div>
+          <h3>Garanzia di 15 giorni senza rischi</h3>
+          <p>Esplora i 10 volumi, stampa le guide e dipingi i tuoi primi progetti in totale tranquillità. Se entro 15 giorni senti che l’Accademia non fa per te, scrivici e ti rimborsiamo l’intero importo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-bordered">
+    <div class="container-narrow">
+      <div class="center">
+        <p class="kicker-muted">Tutto chiaro prima di iniziare</p>
+        <h2 class="section-title" style="margin-top:10px">Domande frequenti</h2>
+      </div>
+      <div class="faq-list" id="faq-list"></div>
+    </div>
+  </section>
+
+  <section class="final-close">
+    <div class="container-narrow">
+      <p class="kicker-gold">Il tuo spazio creativo inizia oggi</p>
+      <h2>È arrivato il tuo momento di dipingere.</h2>
+      <p class="lead">Non serve talento innato né esperienza precedente. Bastano un pennello, venti minuti tranquilli e un percorso chiaro che ti accompagna passo dopo passo.</p>
+      <div class="cta-wrap">
+        <a class="btn-light" href="https://manual-arteterapia.impultienda.ar/checkout">Inizia ora a €19,90 →</a>
+      </div>
+      <p class="micro">Pagamento unico · Accesso immediato via email · Garanzia di 15 giorni</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand">Accademia di Acquerello Creativo™</div>
+  <div class="footer-links">
+    <a href="#metodo">Il metodo</a>
+    <a href="#progetti">Progetti</a>
+    <a href="#bonus">7 bonus</a>
+    <a href="#offerta">Offerta</a>
+  </div>
+  <p class="footer-copy">© 2026 Accademia di Acquerello Creativo™ · Tutti i diritti riservati · Prodotto digitale con accesso immediato via email.</p>
+</footer>
+
+<div class="mobile-bar" id="mobile-bar">
+  <div class="mobile-price">
+    <s>€197,00</s>
+    <strong>€19,90</strong>
+  </div>
+  <a class="mobile-cta" href="https://manual-arteterapia.impultienda.ar/checkout">Ottieni il pack →</a>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Anteprima immagine">
+  <div class="lightbox-dialog">
+    <div class="lightbox-head">
+      <div>
+        <h3 id="lb-title"></h3>
+        <small id="lb-meta"></small>
+      </div>
+      <button class="lightbox-close" id="lb-close" type="button" aria-label="Chiudi anteprima">×</button>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lb-img" src="" alt="">
+      <button class="lightbox-nav lightbox-prev" id="lb-prev" type="button" aria-label="Immagine precedente">←</button>
+      <button class="lightbox-nav lightbox-next" id="lb-next" type="button" aria-label="Immagine successiva">→</button>
+    </div>
+    <div class="lightbox-foot">
+      <span id="lb-sub"></span>
+      <span id="lb-count" class="tabular"></span>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var STEPS=[
+    {meta:'01. Bozzetto semplice · Circa 5 minuti',detail:'Ogni progetto si apre con forme geometriche semplici e guide visive proporzionate. Anche se non hai mai disegnato, sai esattamente dove appoggiare la matita prima di toccare il colore.',outcome:'Foglio pronto e composizione già bilanciata'},
+    {meta:'02. Prime velature · Circa 10 minuti',detail:'Ti mostriamo la quantità ideale di acqua e pigmento per ogni passaggio, evitando macchie indesiderate o colori spenti. Impari a lasciare respirare il bianco della carta.',outcome:'Fondo luminoso e sfumature trasparenti'},
+    {meta:'03. Strati e profondità · Circa 10 minuti',detail:'Una volta asciutta la prima base, aggiungi i mezzitoni e i punti scuri nella sequenza corretta. È il momento in cui il foglio piatto prende vita e acquista tridimensionalità.',outcome:'Dipinto equilibrato con luce naturale'},
+    {meta:'04. Dettagli e firma · Circa 5 minuti',detail:'Rifinisci solo ciò che attira lo sguardo con il pennello sottile, togli il nastro carta e goditi un’opera pulita, coerente e degna di essere incorniciata o regalata.',outcome:'Opera finita di cui essere fiera'}
+  ];
+
+  var PROJECTS=[
+    {title:'Tavola guidata 01',subtitle:'Bozzetto essenziale, velature morbide e rifiniture finali',level:'Base',duration:'20 min',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791239989859_imagen-de-chatgpt-5-oct-2026-06-36-53-p-m-1.webp'},
+    {title:'Tavola guidata 02',subtitle:'Controllo dell’acqua e transizioni tonali pulite',level:'Base',duration:'25 min',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791239989308_imagen-de-chatgpt-5-oct-2026-06-36-48-p-m-2.webp'},
+    {title:'Tavola guidata 03',subtitle:'Sovrapposizione di strati trasparenti e luci naturali',level:'Base',duration:'25 min',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791239988756_imagen-de-chatgpt-5-oct-2026-06-36-47-p-m-1.webp'},
+    {title:'Tavola guidata 04',subtitle:'Armonia cromatica con palette limitata a 3 pigmenti',level:'Intermedio',duration:'30 min',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791239988114_imagen-de-chatgpt-5-oct-2026-06-36-54-p-m-3.webp'},
+    {title:'Tavola guidata 05',subtitle:'Gestione dei bordi morbidi e contrasti netti',level:'Intermedio',duration:'35 min',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791239987469_imagen-de-chatgpt-5-oct-2026-06-36-54-p-m-2.webp'},
+    {title:'Tavola guidata 06',subtitle:'Costruzione del volume con ombre calde e fredde',level:'Intermedio',duration:'35 min',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791239986892_imagen-de-chatgpt-5-oct-2026-06-36-57-p-m-8.webp'},
+    {title:'Tavola guidata 07',subtitle:'Texture leggere e dettagli finali a pennello sottile',level:'Creativo',duration:'40 min',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791239986243_imagen-de-chatgpt-5-oct-2026-06-36-56-p-m-7.webp'},
+    {title:'Tavola guidata 08',subtitle:'Equilibrio tra spazi bianchi e macchie espressive',level:'Creativo',duration:'40 min',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791239985617_imagen-de-chatgpt-5-oct-2026-06-36-55-p-m-5.webp'},
+    {title:'Tavola guidata 09',subtitle:'Stratificazione progressiva per profondità atmosferica',level:'Creativo',duration:'45 min',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791239984933_imagen-de-chatgpt-5-oct-2026-06-36-58-p-m-10.webp'},
+    {title:'Tavola guidata 10',subtitle:'Rifinitura d’autore pronta da incorniciare o regalare',level:'Creativo',duration:'45 min',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791239984097_imagen-de-chatgpt-5-oct-2026-06-36-57-p-m-9.webp'}
+  ];
+
+  var BONUSES=[
+    {id:1,title:'Guida alle miscele di colori',desc:'Tabella scaricabile con oltre 40 combinazioni pronte per trovare la tonalità esatta senza sprecare pigmento né carta.',val:27,tag:'+40 combinazioni pronte',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791240854088_bonus-1-guida-alle-miscele-di-colori.webp'},
+    {id:2,title:'Guida livello pro',desc:'Tecniche avanzate spiegate in modo semplice: velature multiple, granulazione, mascheratura e gestione controllata degli strati.',val:39,tag:'Tecniche avanzate passo passo',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791240855234_bonus-2-guida-livello-pro.webp'},
+    {id:3,title:'Modelli di composizione',desc:'5 schemi stampabili per organizzare i soggetti sul foglio con equilibrio professionale prima di intingere il pennello.',val:15,tag:'5 schemi stampabili',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791242794394_bonus-3-modelli-di-composizione-azul.webp'},
+    {id:4,title:'Lista dei materiali essenziali',desc:'Selezione ragionata di pennelli, grammatura della carta e set di colori suddivisa per livello di esperienza e budget.',val:12,tag:'Risparmia su acquisti inutili',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791240857091_bonus-4-lista-dei-materiali-essenziali.webp'},
+    {id:5,title:'Guida alla flora e ai botanicals',desc:'Istruzioni dettagliate per dipingere petali, foglie, venature e rami armoniosi. Include 20 specie botaniche illustrate.',val:22,tag:'20 specie botaniche',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791240857719_bonus-5-guida-alla-flora-e-ai-botanicals.webp'},
+    {id:6,title:'Tabella di marcia per principianti',desc:'Piano guidato di 30 giorni con progetti ordinati dal più semplice al più ricco per trasformare la pratica in un’abitudine rilassante.',val:17,tag:'Piano guidato 30 giorni',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791242793663_bonus-6-tabella-di-marcia-per-principianti-rojo-pavo-real.webp'},
+    {id:7,title:'Palette di colori per stagione',desc:'4 palette curate nei minimi dettagli — primavera, estate, autunno e inverno — con armonie già bilanciate da copiare subito.',val:14,tag:'4 palette stagionali',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791240859582_bonus-7-palette-di-colori-per-stagione.webp'}
+  ];
+
+  var TESTIMONIALS=[
+    {title:'Tramonto in montagna',quote:'Non avrei mai pensato di poter dipingere qualcosa di così bello nella prima settimana. Ho già completato 12 progetti.',who:'Chiara F.',meta:'Principiante · Milano',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791241193499_foto-1-atardecer-montana.webp'},
+    {title:'Carpe koi',quote:'La guida alle miscele di colori ha cambiato tutto. Prima mescolavo senza capire; ora i miei acquerelli sono completamente diversi.',who:'Giulia M.',meta:'Hobbista · Roma',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791241194432_foto-2-peces-koi.webp'},
+    {title:'Costa marina',quote:'Qui posso andare al mio ritmo e in un mese ho fatto più progetti che nell’anno precedente.',who:'Elena R.',meta:'Allieva · Torino',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791241192214_foto-3-costa-mar.webp'},
+    {title:'Cielo galattico',quote:'Ogni progetto è spiegato in modo chiaro e mi ha dato la spinta per continuare. Ora dipingo ogni fine settimana.',who:'Francesca T.',meta:'Designer · Bologna',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791241192902_foto-4-galaxia.webp'},
+    {title:'Ritratto di volpe',quote:'Ho comprato il pack come regalo per mia madre. Dice che è il regalo più utile degli ultimi anni.',who:'Valentina C.',meta:'Allieva · Napoli',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791241191206_foto-5-zorro.webp'},
+    {title:'Colibrì botanico',quote:'Pensavo di non avere talento. Ora ho i miei quadri appesi in casa e questo non ha prezzo.',who:'Alessandra B.',meta:'Allieva · Firenze',image:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791241208966_foto-6-colibri.webp'}
+  ];
+
+  var FAQS=[
+    {q:'Non ho mai preso un pennello in mano: è adatto anche a me?',a:'Sì. L’Accademia parte dalle basi assolute con progetti ordinati dal più semplice al più completo. La Tabella di marcia di 30 giorni ti accompagna un piccolo passo alla volta, anche con soli 20 minuti liberi.'},
+    {q:'È un pagamento unico o un abbonamento mensile?',a:'È un pagamento unico di €19,90. Non ci sono rinnovi automatici, costi nascosti né abbonamenti. Una volta acquistato, il percorso resta tuo per sempre.'},
+    {q:'Come e quando ricevo il materiale dopo l’acquisto?',a:'Subito dopo la conferma del pagamento ricevi un’email con il link diretto per accedere e scaricare i 10 volumi, gli oltre 150 progetti, i 7 bonus e le istruzioni per il certificato.'},
+    {q:'Posso consultarlo da cellulare o tablet, o va stampato?',a:'Puoi fare entrambe le cose. Tutto il materiale è leggibile comodamente da smartphone, tablet o computer, e gli schemi di composizione e la guida alle miscele sono pronti da stampare.'},
+    {q:'Che materiali devo comprare per iniziare?',a:'Puoi iniziare con una semplice scatola di acquerelli scolastici, uno o due pennelli tondi e carta da 300 g/m². Nel Bonus 4 trovi la lista essenziale divisa per budget così non sprechi denaro in accessori superflui.'},
+    {q:'Come funziona esattamente il certificato di completamento?',a:'È già incluso nel prezzo senza costi aggiuntivi. Al termine del tuo percorso potrai ottenere il Certificato Accademia di Acquerello Creativo™ come ricordo tangibile del traguardo raggiunto.'},
+    {q:'Cosa lo distingue dai tutorial gratuiti su YouTube o Pinterest?',a:'I video sparsi ti lasciano senza un metodo e spesso danno per scontati passaggi fondamentali. Qui hai un percorso strutturato di 10 libri, oltre 420 illustrazioni di riferimento e un ordine preciso per migliorare davvero.'},
+    {q:'Come funziona la garanzia di 15 giorni?',a:'Hai 15 giorni completi dal momento dell’acquisto per sfogliare i libri e provare i progetti. Se senti che il percorso non fa per te, ti basta contattarci per ricevere il rimborso completo.'}
+  ];
+
+  var D=20*60*1000,K='acquerello_lancio_end_v2',end=+localStorage.getItem(K)||0,now=Date.now();
+  if(!end||end<=now||end>now+D){end=now+D;localStorage.setItem(K,String(end));}
+  function updateTimer(){
+    var r=end-Date.now(),el=document.getElementById('promo-timer');
+    if(!el)return;
+    if(r<=0){el.textContent='Ultima finestra disponibile oggi';return;}
+    var m=Math.floor(r/60000),s=Math.floor((r%60000)/1000);
+    el.textContent='Prezzo riservato per '+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+  }
+  updateTimer();setInterval(updateTimer,1000);
+
+  var vid=document.getElementById('hero-video'),bPlay=document.getElementById('btn-play'),bMute=document.getElementById('btn-mute');
+  if(vid){
+    vid.muted=true;vid.defaultMuted=true;
+    var pr=vid.play();
+    if(pr!==undefined)pr.catch(function(){if(bPlay)bPlay.textContent='▶';});
+    if(bPlay)bPlay.onclick=function(){
+      if(vid.paused){vid.play();bPlay.textContent='❚❚';bPlay.setAttribute('aria-label','Metti in pausa video');}
+      else{vid.pause();bPlay.textContent='▶';bPlay.setAttribute('aria-label','Riproduci video');}
+    };
+    if(bMute)bMute.onclick=function(){
+      vid.muted=!vid.muted;
+      bMute.textContent=vid.muted?'🔇':'🔊';
+      bMute.setAttribute('aria-label',vid.muted?'Attiva audio video':'Disattiva audio video');
+    };
+  }
+
+  document.querySelectorAll('.step-tab').forEach(function(btn){
+    btn.onclick=function(){
+      var idx=+btn.dataset.step,data=STEPS[idx];
+      document.querySelectorAll('.step-tab').forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      document.getElementById('step-meta').textContent=data.meta;
+      document.getElementById('step-detail').textContent=data.detail;
+      document.getElementById('step-outcome').textContent=data.outcome;
+    };
+  });
+
+  var lb=document.getElementById('lightbox'),lbItems=[],lbIdx=0;
+  function renderLB(){
+    var item=lbItems[lbIdx];if(!item)return;
+    document.getElementById('lb-img').src=item.src;
+    document.getElementById('lb-img').alt=item.title;
+    document.getElementById('lb-title').textContent=item.title;
+    document.getElementById('lb-meta').textContent=item.meta||'';
+    document.getElementById('lb-sub').textContent=item.sub||'';
+    document.getElementById('lb-count').textContent=lbItems.length>1?(lbIdx+1)+' / '+lbItems.length:'';
+    document.getElementById('lb-prev').style.display=lbItems.length>1?'block':'none';
+    document.getElementById('lb-next').style.display=lbItems.length>1?'block':'none';
+  }
+  function openLB(items,index){lbItems=items;lbIdx=index;renderLB();lb.classList.add('open');document.body.style.overflow='hidden';}
+  function closeLB(){lb.classList.remove('open');document.body.style.overflow='';}
+  document.getElementById('lb-close').onclick=closeLB;
+  document.getElementById('lb-prev').onclick=function(){lbIdx=(lbIdx-1+lbItems.length)%lbItems.length;renderLB();};
+  document.getElementById('lb-next').onclick=function(){lbIdx=(lbIdx+1)%lbItems.length;renderLB();};
+  lb.onclick=function(e){if(e.target===lb)closeLB();};
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape')closeLB();
+    if(e.key==='ArrowRight'&&lbItems.length>1){lbIdx=(lbIdx+1)%lbItems.length;renderLB();}
+    if(e.key==='ArrowLeft'&&lbItems.length>1){lbIdx=(lbIdx-1+lbItems.length)%lbItems.length;renderLB();}
+  });
+
+  var pTrack=document.getElementById('projects-track');
+  function renderProjects(filter){
+    var list=filter==='Tutti'?PROJECTS:PROJECTS.filter(function(p){return p.level===filter;});
+    pTrack.innerHTML=list.map(function(p,i){
+      return '<button class="project-card" type="button" data-pidx="'+i+'">'+
+        '<div class="thumb"><img src="'+p.image+'" alt="'+p.title+'" loading="lazy"></div>'+
+        '<div class="meta"><small>'+p.level+' · '+p.duration+'</small><h3>'+p.title+'</h3></div></button>';
+    }).join('');
+    pTrack.scrollLeft=0;
+    pTrack.querySelectorAll('.project-card').forEach(function(card){
+      card.onclick=function(){
+        openLB(list.map(function(p){return{src:p.image,title:p.title,meta:'Livello '+p.level+' · '+p.duration+' · Passo dopo passo',sub:p.subtitle};}),+card.dataset.pidx);
+      };
+    });
+  }
+  renderProjects('Tutti');
+  document.querySelectorAll('.filter-btn').forEach(function(b){
+    b.onclick=function(){
+      document.querySelectorAll('.filter-btn').forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      renderProjects(b.dataset.filter);
+    };
+  });
+
+  document.getElementById('open-cert').onclick=function(){
+    openLB([{src:'https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/ad159bb8-ba25-497e-ba11-5549a3bf8c75/1791241575847_certificato-acquerello-creativo.webp',title:'Certificato Accademia di Acquerello Creativo™',meta:'Incluso nel pack completo',sub:'Riconoscimento ufficiale del percorso completato, senza costi aggiuntivi.'}],0);
+  };
+
+  var bGrid=document.getElementById('bonus-grid');
+  bGrid.innerHTML=BONUSES.map(function(b,i){
+    return '<article class="bonus-card'+(i===0?' featured':'')+'">'+
+      '<button class="bonus-media" type="button" data-bidx="'+i+'"><img src="'+b.image+'" alt="'+b.title+'" loading="lazy"></button>'+
+      '<div class="bonus-body"><div><div class="bonus-meta">Bonus 0'+b.id+' · '+b.tag+'</div><h3>'+b.title+'</h3><p>'+b.desc+'</p></div>'+
+      '<div class="bonus-price-row"><s>Valore €'+b.val+'</s><strong>Incluso gratis</strong></div></div></article>';
+  }).join('');
+  bGrid.querySelectorAll('.bonus-media').forEach(function(btn){
+    btn.onclick=function(){
+      openLB(BONUSES.map(function(b){return{src:b.image,title:'Bonus '+b.id+' — '+b.title,meta:'Valore singolo €'+b.val+' · Incluso gratis oggi',sub:b.desc};}),+btn.dataset.bidx);
+    };
+  });
+
+  var tTrack=document.getElementById('testimonials-track');
+  tTrack.innerHTML=TESTIMONIALS.map(function(t,i){
+    return '<article class="testi-card">'+
+      '<button class="testi-media" type="button" data-tidx="'+i+'"><img src="'+t.image+'" alt="'+t.title+' — opera di '+t.who+'" loading="lazy"></button>'+
+      '<div class="testi-body"><div><div class="stars" aria-label="5 stelle su 5">★★★★★</div><p class="testi-quote">“'+t.quote+'”</p></div>'+
+      '<div class="testi-who"><strong>'+t.who+'</strong> · '+t.meta+'</div></div></article>';
+  }).join('');
+  tTrack.querySelectorAll('.testi-media').forEach(function(btn){
+    btn.onclick=function(){
+      openLB(TESTIMONIALS.map(function(t){return{src:t.image,title:t.title,meta:t.who+' · '+t.meta,sub:'“'+t.quote+'”'};}),+btn.dataset.tidx);
+    };
+  });
+
+  document.querySelectorAll('[data-slide]').forEach(function(btn){
+    btn.onclick=function(){
+      var tr=document.getElementById(btn.dataset.slide);if(!tr)return;
+      var card=tr.firstElementChild,step=card?card.getBoundingClientRect().width+16:300;
+      var max=tr.scrollWidth-tr.clientWidth;
+      if(btn.dataset.dir==='next'){tr.scrollLeft>=max-16?tr.scrollTo({left:0,behavior:'smooth'}):tr.scrollBy({left:step,behavior:'smooth'});}
+      else{tr.scrollLeft<=16?tr.scrollTo({left:max,behavior:'smooth'}):tr.scrollBy({left:-step,behavior:'smooth'});}
+    };
+  });
+
+  var faqList=document.getElementById('faq-list');
+  faqList.innerHTML=FAQS.map(function(f,i){
+    return '<div class="faq-item'+(i===0?' open':'')+'">'+
+      '<button class="faq-btn" type="button" aria-expanded="'+(i===0?'true':'false')+'"><span>'+f.q+'</span><span class="faq-icon">'+(i===0?'−':'+')+'</span></button>'+
+      '<div class="faq-body">'+f.a+'</div></div>';
+  }).join('');
+  faqList.querySelectorAll('.faq-btn').forEach(function(btn){
+    btn.onclick=function(){
+      var item=btn.closest('.faq-item'),wasOpen=item.classList.contains('open');
+      faqList.querySelectorAll('.faq-item').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-btn').setAttribute('aria-expanded','false');
+        o.querySelector('.faq-icon').textContent='+';
+      });
+      if(!wasOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        btn.querySelector('.faq-icon').textContent='−';
+      }
+    };
+  });
+
+  var mBar=document.getElementById('mobile-bar');
+  window.addEventListener('scroll',function(){
+    if(mBar)mBar.classList.toggle('visible',window.scrollY>560);
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
